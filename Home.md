@@ -1,3 +1,13 @@
+# 2018-05-18
+arbetade på att få video att fungera på desktop, blev därefter tillsagd att använda en Gif istället, vilket gör att jag nu insett att all tid jag lagt på min sida har varit bortkastad...
+## vad gick bra?
+gjorde framsteg tills jag förstod att jag arbetade helt fel
+## Vad gick mindre bra?
+Tja...
+## Vad ska jag tänka på tills nästa gång?
+fråga om allt jag gör, så att det inte finns ett mycket enklare sätt att göra det
+
+
 # 2018-05-04
 video på homepage fungerar nu i mobilkonfigurationen, den behövde sättas i en container och skalas i förhållande till den.
 stasis fungerar igen, den bråkade med onedrive, som nästan varje mapp i min dator ligger i. Nästa uppgift blir att skapa den planerade menysidan med JavaScript.
