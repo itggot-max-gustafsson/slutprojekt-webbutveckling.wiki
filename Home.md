@@ -1,3 +1,5 @@
+# MED 10 TIMMAR KVAR TÄNKER JAG BÖRJA OM MED DETTA PROJEKT
+
 # 2018-05-18
 arbetade på att få video att fungera på desktop, blev därefter tillsagd att använda en Gif istället, vilket gör att jag nu insett att all tid jag lagt på min sida har varit bortkastad...
 ## vad gick bra?
